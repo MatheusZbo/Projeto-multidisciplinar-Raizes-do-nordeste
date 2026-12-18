@@ -1,0 +1,99 @@
+{
+  "total": 98.3,
+  "modulos": {
+    "raizes/api/app.py": {
+      "linhas": 151,
+      "cobertas": 148,
+      "percentual": 98.0,
+      "faltando": [
+        184,
+        185,
+        187
+      ]
+    },
+    "raizes/application/checkout.py": {
+      "linhas": 263,
+      "cobertas": 255,
+      "percentual": 97.0,
+      "faltando": [
+        106,
+        107,
+        168,
+        185,
+        203,
+        205,
+        260,
+        283
+      ]
+    },
+    "raizes/application/conta.py": {
+      "linhas": 110,
+      "cobertas": 110,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "raizes/domain/erros.py": {
+      "linhas": 33,
+      "cobertas": 33,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "raizes/domain/fidelidade.py": {
+      "linhas": 7,
+      "cobertas": 7,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "raizes/domain/modelos.py": {
+      "linhas": 137,
+      "cobertas": 137,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "raizes/domain/validacoes.py": {
+      "linhas": 20,
+      "cobertas": 20,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "raizes/infrastructure/auditoria.py": {
+      "linhas": 34,
+      "cobertas": 34,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "raizes/infrastructure/pagamento_mock.py": {
+      "linhas": 50,
+      "cobertas": 49,
+      "percentual": 98.0,
+      "faltando": [
+        53
+      ]
+    },
+    "raizes/infrastructure/relogio.py": {
+      "linhas": 12,
+      "cobertas": 11,
+      "percentual": 91.7,
+      "faltando": [
+        6
+      ]
+    },
+    "raizes/infrastructure/repositorios.py": {
+      "linhas": 109,
+      "cobertas": 105,
+      "percentual": 96.3,
+      "faltando": [
+        70,
+        79,
+        83,
+        104
+      ]
+    },
+    "raizes/infrastructure/seguranca.py": {
+      "linhas": 65,
+      "cobertas": 65,
+      "percentual": 100.0,
+      "faltando": []
+    }
+  }
+}

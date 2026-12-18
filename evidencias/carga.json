@@ -1,0 +1,92 @@
+[
+  {
+    "etapa": "Carga nominal",
+    "vus": 25,
+    "duracao_s": 15.4,
+    "requisicoes": 3960,
+    "throughput_rps": 257.2,
+    "p50_ms": 1.8,
+    "p95_ms": 109.8,
+    "p99_ms": 119.5,
+    "media_ms": 28.6,
+    "erros": 0,
+    "taxa_erro_pct": 0.0,
+    "por_endpoint": {
+      "GET cardápio": {
+        "n": 1320,
+        "p50": 1.3,
+        "p95": 3.5
+      },
+      "POST pedido": {
+        "n": 1320,
+        "p50": 1.3,
+        "p95": 3.9
+      },
+      "POST pagamento": {
+        "n": 1320,
+        "p50": 83.0,
+        "p95": 117.8
+      }
+    }
+  },
+  {
+    "etapa": "Pico (horário do café)",
+    "vus": 75,
+    "duracao_s": 15.4,
+    "requisicoes": 11517,
+    "throughput_rps": 749.8,
+    "p50_ms": 5.2,
+    "p95_ms": 113.6,
+    "p99_ms": 124.7,
+    "media_ms": 31.8,
+    "erros": 0,
+    "taxa_erro_pct": 0.0,
+    "por_endpoint": {
+      "GET cardápio": {
+        "n": 3839,
+        "p50": 2.2,
+        "p95": 16.4
+      },
+      "POST pedido": {
+        "n": 3839,
+        "p50": 2.7,
+        "p95": 18.3
+      },
+      "POST pagamento": {
+        "n": 3839,
+        "p50": 86.0,
+        "p95": 121.8
+      }
+    }
+  },
+  {
+    "etapa": "Estresse",
+    "vus": 150,
+    "duracao_s": 15.5,
+    "requisicoes": 15687,
+    "throughput_rps": 1013.6,
+    "p50_ms": 64.6,
+    "p95_ms": 167.7,
+    "p99_ms": 206.4,
+    "media_ms": 78.3,
+    "erros": 0,
+    "taxa_erro_pct": 0.0,
+    "por_endpoint": {
+      "GET cardápio": {
+        "n": 5229,
+        "p50": 43.3,
+        "p95": 105.1
+      },
+      "POST pedido": {
+        "n": 5229,
+        "p50": 44.0,
+        "p95": 103.2
+      },
+      "POST pagamento": {
+        "n": 5229,
+        "p50": 129.7,
+        "p95": 194.4
+      }
+    }
+  }
+]

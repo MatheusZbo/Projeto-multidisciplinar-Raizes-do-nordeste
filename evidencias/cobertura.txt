@@ -1,0 +1,16 @@
+Módulo                                        Linhas  Falta     Cob.
+--------------------------------------------------------------------
+raizes/api/app.py                                151      3    98.0%
+raizes/application/checkout.py                   263      8    97.0%
+raizes/application/conta.py                      110      0   100.0%
+raizes/domain/erros.py                            33      0   100.0%
+raizes/domain/fidelidade.py                        7      0   100.0%
+raizes/domain/modelos.py                         137      0   100.0%
+raizes/domain/validacoes.py                       20      0   100.0%
+raizes/infrastructure/auditoria.py                34      0   100.0%
+raizes/infrastructure/pagamento_mock.py           50      1    98.0%
+raizes/infrastructure/relogio.py                  12      1    91.7%
+raizes/infrastructure/repositorios.py            109      4    96.3%
+raizes/infrastructure/seguranca.py                65      0   100.0%
+--------------------------------------------------------------------
+TOTAL                                            991     17    98.3%

@@ -1,0 +1,41 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /opt/raizes-qa
+configfile: pytest.ini
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 32 items
+
+tests/system/test_cenarios_sistema.py::test_ct01_pedido_completo_no_app_com_cartao_aprovado PASSED [  3%]
+tests/system/test_cenarios_sistema.py::test_ct02_pagamento_recusado_pelo_emissor PASSED [  6%]
+tests/system/test_cenarios_sistema.py::test_ct03_timeout_do_provedor_sem_cobranca_duplicada PASSED [  9%]
+tests/system/test_cenarios_sistema.py::test_ct04_provedor_de_pagamento_fora_do_ar PASSED [ 12%]
+tests/system/test_cenarios_sistema.py::test_ct05_item_de_cozinha_completa_bloqueado_em_quiosque PASSED [ 15%]
+tests/system/test_cenarios_sistema.py::test_ct06_produto_junino_so_aparece_no_periodo PASSED [ 18%]
+tests/system/test_cenarios_sistema.py::test_ct07_estoque_insuficiente_informa_saldo PASSED [ 21%]
+tests/system/test_cenarios_sistema.py::test_ct08_dois_clientes_disputam_o_ultimo_item PASSED [ 25%]
+tests/system/test_cenarios_sistema.py::test_ct09_quantidade_invalida[0] PASSED [ 28%]
+tests/system/test_cenarios_sistema.py::test_ct09_quantidade_invalida[-1] PASSED [ 31%]
+tests/system/test_cenarios_sistema.py::test_ct09_quantidade_invalida[21] PASSED [ 34%]
+tests/system/test_cenarios_sistema.py::test_ct09_quantidade_invalida[dois] PASSED [ 37%]
+tests/system/test_cenarios_sistema.py::test_ct10_login_invalido_e_bloqueio_por_tentativas PASSED [ 40%]
+tests/system/test_cenarios_sistema.py::test_ct10b_bloqueio_expira_apos_15_minutos PASSED [ 43%]
+tests/system/test_cenarios_sistema.py::test_ct11_pedido_anonimo_no_totem_sem_dados_pessoais PASSED [ 46%]
+tests/system/test_cenarios_sistema.py::test_ct12_pedido_no_app_exige_login PASSED [ 50%]
+tests/system/test_cenarios_sistema.py::test_ct13_balcao_atendente_registra_pagamento_em_dinheiro PASSED [ 53%]
+tests/system/test_cenarios_sistema.py::test_ct14_cliente_nao_usa_fluxo_exclusivo_do_balcao PASSED [ 56%]
+tests/system/test_cenarios_sistema.py::test_ct15_pickup_valida_horario_de_retirada[2026-12-18T11:40-422-HORARIO_RETIRADA_INVALIDO] PASSED [ 59%]
+tests/system/test_cenarios_sistema.py::test_ct15_pickup_valida_horario_de_retirada[2026-12-18T23:00-422-FORA_DO_HORARIO] PASSED [ 62%]
+tests/system/test_cenarios_sistema.py::test_ct15_pickup_valida_horario_de_retirada[None-400-HORARIO_RETIRADA_OBRIGATORIO] PASSED [ 65%]
+tests/system/test_cenarios_sistema.py::test_ct15_pickup_valida_horario_de_retirada[2026-12-18T11:45-201-None] PASSED [ 68%]
+tests/system/test_cenarios_sistema.py::test_ct16_webhook_com_assinatura_invalida_e_evento_duplicado PASSED [ 71%]
+tests/system/test_cenarios_sistema.py::test_ct17_cliente_nao_acessa_pedido_de_outro PASSED [ 75%]
+tests/system/test_cenarios_sistema.py::test_ct18_cadastro_com_consentimento_granular_e_desmarcado_por_padrao PASSED [ 78%]
+tests/system/test_cenarios_sistema.py::test_ct18b_cadastro_sem_aceite_da_politica_e_recusado PASSED [ 81%]
+tests/system/test_cenarios_sistema.py::test_ct19_sem_consentimento_de_fidelidade_nao_acumula_pontos PASSED [ 84%]
+tests/system/test_cenarios_sistema.py::test_ct20_direitos_do_titular_exportar_revogar_e_excluir PASSED [ 87%]
+tests/system/test_cenarios_sistema.py::test_ct21_reserva_expirada_antes_do_pagamento PASSED [ 90%]
+tests/system/test_cenarios_sistema.py::test_ct22_cancelamento_de_pedido_pago_exige_gerente PASSED [ 93%]
+tests/system/test_cenarios_sistema.py::test_ct23_cliente_cancela_pedido_ainda_nao_pago PASSED [ 96%]
+tests/system/test_cenarios_sistema.py::test_ct24_canal_desativado_na_unidade PASSED [100%]
+
+============================== 32 passed in 0.97s ==============================
